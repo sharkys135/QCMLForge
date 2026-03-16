@@ -234,3 +234,5 @@ d3data.json
 simple-dftd3/
 tmp.xyz
 literature
+slurm.py
+am_training.sh
